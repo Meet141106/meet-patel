@@ -132,7 +132,7 @@ const projects: Project[] = [
     title: 'CharityFire',
     category: 'BLOCKCHAIN / FINTECH / DONATIONS',
     description:
-      'A decentralized fundraising tool utilizing public smart contracts to route funds directly to verify charity wallets, eliminating middleman fees and maximizing transaction traceability.',
+      'A decentralized fundraising tool utilizing public smart contracts to route funds directly to verified charity wallets, eliminating middleman fees and maximizing transaction traceability.',
     githubUrl: 'https://github.com/Meet141106/CharityFire',
     tech: [
       'React.js',
